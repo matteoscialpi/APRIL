@@ -1,0 +1,45 @@
+name: gw-env
+channels:
+  - conda-forge
+  - nvidia
+  - pytorch
+  - defaults
+channel_priority: strict
+dependencies:
+  - python=3.12
+  - lalsimulation=6.1.0
+  - lalsuite
+  - lalsimulation-data
+  - bilby
+  - gwpy
+  - gwosc
+  - gwdatafind
+  - pycbc
+  - dqsegdb2
+  - ligo-segments
+  - ligo-gracedb
+  - python-ligo-lw
+  - python-lal
+  - python-lalsimulation
+  - python-lalframe
+  - pytorch=2.5.1
+  - pytorch-cuda=12.4
+  - torchaudio=2.5.1
+  - torchvision=0.20.1
+  - cupy
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - h5py
+  - astropy
+  - scikit-learn
+  - seaborn
+  - jupyter
+  - notebook
+  - ipykernel
+  - pip
+  - pip:
+      - wcosmo
+      - gwpopulation
+
